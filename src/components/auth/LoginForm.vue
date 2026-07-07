@@ -40,6 +40,8 @@ const emailInput = useTemplateRef('emailInput')
 onMounted(() => {
   emailInput.value!.focus()
 })
+
+const emit = defineEmits<{ 'submit-form': [payload: { email: string; password: string }] }>()
 </script>
 
 <style scoped>
